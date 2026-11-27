@@ -37,3 +37,9 @@ body {
     background-color: rgb(202, 150, 197);
     color: rgb(25, 45, 63);
 }
+
+.sec2 {
+    display: flex;
+    background-color: rgb(202, 150, 197);
+    padding: 20px;
+}
