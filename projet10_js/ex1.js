@@ -1,4 +1,3 @@
-
 function direBonjour() {
     document.getElementById("message").textContent = "Bonjour ! Bienvenue sur ma page.";
 }
@@ -45,4 +44,5 @@ function calcules() {
     let n3 = prompt ("Donnez la note 3:");
     let Somme = Number(n1) + Number(n2) + Number(n3);
     let Moyenne = Somme/3;
-    document.getElementById("message").textContent ="Somme:"+ Somme + "- Moyenne" +Moyenne.toFixed(2);
+    document.getElementById("message").textContent ="Somme : "+ Somme + " - Moyenne : " +Moyenne.toFixed(2);
+}
